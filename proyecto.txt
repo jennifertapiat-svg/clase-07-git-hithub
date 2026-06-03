@@ -1,0 +1,19 @@
+git commit -m "Primer commit del proyecto"
+Actividad: preparar e iniciar control de versiones del proyecto (git init, add, commit).
+Comando (mini)
+cd C:/Users/TuUsuario/Proyecto
+git init
+git add.
+git commit -m "Primer commit del proyecto"
+Salida esperada (ejemplo)
+Sin salida. Cambias a la carpeta del proyecto.
+Initialized empty Git repository in
+C:/Users/TuUsuario/Proyecto/.git/
+Sin salida (OK). Los archivos quedan en "staging" para el
+próximo commit.
+[main (root-commit) a1b2c3d] Primer commit del proyecto
+4 files changed, 120 insertions(+)
+create mode 100644 index.html
+create mode 100644 ASSETS/IMG/portada.jpg
+create mode 100644 ASSETS/CSS/styles.css
+create mod
